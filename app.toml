@@ -1,0 +1,17 @@
+id = "glyphgrove"
+name = "X-Glyphgrove"
+kind = "lib"
+status = "active"
+managed = true
+exempt = false
+autostart = false
+data_paths = ["./Local"]
+config_paths = ["./recipe.json", "./requirements.txt"]
+git_policy = "private"
+
+[backup]
+"policy" = "preserve in place"
+
+[package]
+"profile" = "tree"
+"inputs" = ["recipe.json", "departure-recipe.json", "tool", "web", "licenses", "requirements.txt"]
